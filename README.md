@@ -21,10 +21,13 @@ Ce profil GitHub est un espace où je partage mes projets, mes réalisations et 
 ## 💻 Compétences techniques
 
 **Langages de programmation :**
-Python, C, Java, JavaScript.
+Python, C, Java, JavaScript,Dart.
 
 **Développement Web :**
 HTML, CSS.
+
+Développement mobile :
+Flutter. 
 
 **Bases de données :**
 SQL, MySQL, Oracle.
